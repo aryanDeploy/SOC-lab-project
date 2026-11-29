@@ -448,4 +448,4 @@ This project was built entirely in an **isolated home lab** for learning and def
 
 ## 👤 Author
 
-**Sahil**, aspiring SOC Analyst. Connect with me on [LinkedIn](https://www.linkedin.com/) · More projects on [GitHub](https://github.com/)
+**Aryan**, aspiring SOC Analyst. Connect with me on [LinkedIn](https://www.linkedin.com/in/aryan-sharma-soc/) · 
